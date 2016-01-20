@@ -3,7 +3,7 @@
 | Field  | Value                                                            |
 | ------ | ---------------------------------------------------------------- |
 | Name   | blaze-inferno.jpg                                                |
-| Path   | /Users/user/Downloads/blaze-inferno.jpg                          |
+| Path   | /Users/itsme/Downloads/blaze-inferno.jpg                          |
 | Size   | 426.2 kB                                                         |
 | MD5    | 6f7864266c0b64a5d1c287a6e643bd9c                                 |
 | SHA1   | e91e6b62bc573d8082a1ff14a2f2c08de0d2dab9                         |
