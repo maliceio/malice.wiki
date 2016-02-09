@@ -39,6 +39,10 @@
 | File Type               | JPEG                                    |
 | APP14 Flags 1           | (none)                                  |
 | Image Height            | 800                                     |
+#### AVG
+| Infected | Result                      | Version   | Updated                         |
+| -------- | --------------------------- | --------- | ------------------------------- |
+| true     | Virus identified EICAR_Test | 13.0.3114 | Tue, 09 Feb 2016 00:27:00 +0000 |
 #### ClamAV
 | Infected | Result | Engine | Known   | Updated  |
 | -------- | ------ | ------ | ------- | -------- |
